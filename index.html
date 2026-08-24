@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LeadConnect | Business Inquiry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    L
+                </div>
+
+                <div class="logo-text">
+                    Lead<span>Connect</span>
+                </div>
+
+            </div>
+
+            <div class="nav-status">
+                <span class="status-dot"></span>
+                Secure Lead Submission
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="hero">
+
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    ● Business Inquiry
+                </div>
+
+                <h1>
+                    Let's Start a
+                    <span>Conversation.</span>
+                </h1>
+
+                <p>
+                    Tell us a little about yourself and your organization.
+                    Submit your details through the form and our team will
+                    get in touch with you.
+                </p>
+
+            </div>
+
+
+            <div class="hero-card">
+
+                <h3>
+                    What happens next?
+                </h3>
+
+                <div class="hero-card-item">
+
+                    <div class="hero-card-icon">
+                        1
+                    </div>
+
+                    <p>
+                        Your information is securely submitted.
+                    </p>
+
+                </div>
+
+
+                <div class="hero-card-item">
+
+                    <div class="hero-card-icon">
+                        2
+                    </div>
+
+                    <p>
+                        Your inquiry is registered with our team.
+                    </p>
+
+                </div>
+
+
+                <div class="hero-card-item">
+
+                    <div class="hero-card-icon">
+                        3
+                    </div>
+
+                    <p>
+                        Our team will review your information.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         MAIN FORM
+    ========================== -->
+
+    <main class="main">
+
+        <div class="form-card">
+
+            <div class="form-header">
+
+                <div>
+
+                    <h2>
+                        Business Information
+                    </h2>
+
+                    <p>
+                        Please provide your contact and organization details.
+                    </p>
+
+                </div>
+
+                <div class="required-note">
+                    <span>*</span> Required fields
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 SALESFORCE WEB-TO-LEAD
+            ========================== -->
+
+            <form
+                action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Dg800000DMTtV"
+                method="POST"
+            >
+
+                <!-- Salesforce Configuration -->
+
+                <input
+                    type="hidden"
+                    name="oid"
+                    value="00Dg800000DMTtV"
+                >
+
+                <input
+                    type="hidden"
+                    name="retURL"
+                    value="https://sappamani123.github.io/salesforce-thank-you-page/"
+                >
+
+                <input
+                    type="hidden"
+                    name="lead_source"
+                    value="Web"
+                >
+
+
+                <!-- =========================
+                     CONTACT INFORMATION
+                ========================== -->
+
+                <div class="section-title">
+
+                    <div class="section-number">
+                        1
+                    </div>
+
+                    Contact Information
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <!-- First Name -->
+
+                    <div class="form-group">
+
+                        <label for="first_name">
+                            First Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="first_name"
+                            name="first_name"
+                            maxlength="40"
+                            placeholder="Enter first name"
+                        >
+
+                    </div>
+
+
+                    <!-- Last Name -->
+
+                    <div class="form-group">
+
+                        <label for="last_name">
+                            Last Name
+                            <span class="required">*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="last_name"
+                            name="last_name"
+                            maxlength="80"
+                            placeholder="Enter last name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            maxlength="80"
+                            placeholder="example@company.com"
+                        >
+
+                    </div>
+
+
+                    <!-- Phone -->
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            maxlength="40"
+                            placeholder="+91 98765 43210"
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =========================
+                     COMPANY INFORMATION
+                ========================== -->
+
+                <div class="section-title">
+
+                    <div class="section-number">
+                        2
+                    </div>
+
+                    Company Information
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <!-- Company -->
+
+                    <div class="form-group">
+
+                        <label for="company">
+                            Company
+                            <span class="required">*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="company"
+                            name="company"
+                            maxlength="40"
+                            placeholder="Enter company name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Industry -->
+
+                    <div class="form-group">
+
+                        <label for="industry">
+                            Industry
+                        </label>
+
+                        <select
+                            id="industry"
+                            name="industry"
+                        >
+
+                            <option value="">
+                                Select industry
+                            </option>
+
+                            <option value="Agriculture">
+                                Agriculture
+                            </option>
+
+                            <option value="Apparel">
+                                Apparel
+                            </option>
+
+                            <option value="Banking">
+                                Banking
+                            </option>
+
+                            <option value="Biotechnology">
+                                Biotechnology
+                            </option>
+
+                            <option value="Chemicals">
+                                Chemicals
+                            </option>
+
+                            <option value="Communications">
+                                Communications
+                            </option>
+
+                            <option value="Construction">
+                                Construction
+                            </option>
+
+                            <option value="Consulting">
+                                Consulting
+                            </option>
+
+                            <option value="Education">
+                                Education
+                            </option>
+
+                            <option value="Electronics">
+                                Electronics
+                            </option>
+
+                            <option value="Energy">
+                                Energy
+                            </option>
+
+                            <option value="Engineering">
+                                Engineering
+                            </option>
+
+                            <option value="Entertainment">
+                                Entertainment
+                            </option>
+
+                            <option value="Environmental">
+                                Environmental
+                            </option>
+
+                            <option value="Finance">
+                                Finance
+                            </option>
+
+                            <option value="Food & Beverage">
+                                Food & Beverage
+                            </option>
+
+                            <option value="Government">
+                                Government
+                            </option>
+
+                            <option value="Healthcare">
+                                Healthcare
+                            </option>
+
+                            <option value="Hospitality">
+                                Hospitality
+                            </option>
+
+                            <option value="Insurance">
+                                Insurance
+                            </option>
+
+                            <option value="Machinery">
+                                Machinery
+                            </option>
+
+                            <option value="Manufacturing">
+                                Manufacturing
+                            </option>
+
+                            <option value="Media">
+                                Media
+                            </option>
+
+                            <option value="Not For Profit">
+                                Not For Profit
+                            </option>
+
+                            <option value="Recreation">
+                                Recreation
+                            </option>
+
+                            <option value="Retail">
+                                Retail
+                            </option>
+
+                            <option value="Shipping">
+                                Shipping
+                            </option>
+
+                            <option value="Technology">
+                                Technology
+                            </option>
+
+                            <option value="Telecommunications">
+                                Telecommunications
+                            </option>
+
+                            <option value="Transportation">
+                                Transportation
+                            </option>
+
+                            <option value="Utilities">
+                                Utilities
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Annual Revenue -->
+
+                    <div class="form-group">
+
+                        <label for="revenue">
+                            Annual Revenue
+                        </label>
+
+                        <input
+                            type="number"
+                            id="revenue"
+                            name="revenue"
+                            placeholder="Enter annual revenue"
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =========================
+                     ADDRESS INFORMATION
+                ========================== -->
+
+                <div class="section-title">
+
+                    <div class="section-number">
+                        3
+                    </div>
+
+                    Address Information
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <!-- Street -->
+
+                    <div class="form-group full-width">
+
+                        <label for="street">
+                            Street Address
+                        </label>
+
+                        <textarea
+                            id="street"
+                            name="street"
+                            placeholder="Enter street address"
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- City -->
+
+                    <div class="form-group">
+
+                        <label for="city">
+                            City
+                        </label>
+
+                        <input
+                            type="text"
+                            id="city"
+                            name="city"
+                            maxlength="40"
+                            placeholder="Enter city"
+                        >
+
+                    </div>
+
+
+                    <!-- State -->
+
+                    <div class="form-group">
+
+                        <label for="state">
+                            State / Province
+                        </label>
+
+                        <input
+                            type="text"
+                            id="state"
+                            name="state"
+                            maxlength="20"
+                            placeholder="Enter state"
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =========================
+                     SUBMIT
+                ========================== -->
+
+                <div class="submit-area">
+
+                    <p class="privacy-text">
+                        By submitting this form, your information will
+                        be securely processed for business communication.
+                    </p>
+
+                    <button
+                        type="submit"
+                        name="submit"
+                        class="submit-btn"
+                    >
+                        Submit Information →
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <p>
+                © 2026 LeadConnect. All rights reserved.
+            </p>
+
+            <p>
+                Lead management powered by
+                <span class="salesforce-label">
+                    Salesforce
+                </span>
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
